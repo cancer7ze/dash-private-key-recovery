@@ -1,3 +1,3 @@
 # dash-private
 
-Dash 
+Dash Private Key 
