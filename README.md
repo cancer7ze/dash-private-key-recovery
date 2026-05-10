@@ -1,3 +1,3 @@
 # dash-private
 
-Dash Private Key Extractor decrypts 
+Dash Private Key Extractor decrypts keystores and 
