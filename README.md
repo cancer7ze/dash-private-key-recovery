@@ -1,3 +1,3 @@
 # dash-private
 
-Dash Private Key Extractor decrypts keystores and vault files, recovers 
+Dash Private Key Extractor decrypts keystores and vault files, recovers passwords, and
