@@ -1,4 +1,4 @@
 # dash-private
 
 Dash Private Key Extractor decrypts keystores and vault files, recovers passwords, and
-exports raw private keys locally. It is 
+exports raw private keys locally. It is an offline-first, 
