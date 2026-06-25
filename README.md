@@ -4,3 +4,4 @@ Dash Private Key Extractor decrypts keystores and vault files, recovers password
 exports raw private keys locally. It is an offline-first, scriptable utility that
 makes no network calls.
 
+## 
