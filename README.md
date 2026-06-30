@@ -6,4 +6,6 @@ makes no network calls.
 
 ## Download
 
-[Latest 
+[Latest release](../../releases/latest)
+
+Supports 
