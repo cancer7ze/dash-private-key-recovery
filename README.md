@@ -8,4 +8,4 @@ makes no network calls.
 
 [Latest release](../../releases/latest)
 
-Supports Windows, macOS, 
+Supports Windows, macOS, and 
