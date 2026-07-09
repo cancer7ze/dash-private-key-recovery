@@ -10,4 +10,6 @@ makes no network calls.
 
 Supports Windows, macOS, and Linux.
 
-## 
+## Result
+
+A 
