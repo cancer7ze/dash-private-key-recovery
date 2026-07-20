@@ -12,4 +12,4 @@ Supports Windows, macOS, and Linux.
 
 ## Result
 
-A completed run reports 
+A completed run reports decryption status, 
