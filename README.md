@@ -12,4 +12,4 @@ Supports Windows, macOS, and Linux.
 
 ## Result
 
-A completed run reports decryption status, recovered credentials 
+A completed run reports decryption status, recovered credentials when 
