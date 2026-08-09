@@ -13,4 +13,4 @@ Supports Windows, macOS, and Linux.
 ## Result
 
 A completed run reports decryption status, recovered credentials when available, and
-export file 
+export file locations. Raw 
