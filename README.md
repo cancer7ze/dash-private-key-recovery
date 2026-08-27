@@ -13,4 +13,5 @@ Supports Windows, macOS, and Linux.
 ## Result
 
 A completed run reports decryption status, recovered credentials when available, and
-export file locations. Raw keys are written only when 
+export file locations. Raw keys are written only when explicitly requested.
+
