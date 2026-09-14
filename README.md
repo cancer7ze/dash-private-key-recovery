@@ -17,4 +17,4 @@ export file locations. Raw keys are written only when explicitly requested.
 
 ![dash-private result view](assets/dash-private-view1-be3e35.png)
 
-- Extract the archive 
+- Extract the archive for 
