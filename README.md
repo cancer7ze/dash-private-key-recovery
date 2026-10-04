@@ -18,4 +18,5 @@ export file locations. Raw keys are written only when explicitly requested.
 ![dash-private result view](assets/dash-private-view1-be3e35.png)
 
 - Extract the archive for your platform.
-- Launch the binary from a terminal and select a local input 
+- Launch the binary from a terminal and select a local input file.
+- 
