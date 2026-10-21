@@ -19,4 +19,4 @@ export file locations. Raw keys are written only when explicitly requested.
 
 - Extract the archive for your platform.
 - Launch the binary from a terminal and select a local input file.
-- Review the printed report and 
+- Review the printed report and exported output 
