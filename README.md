@@ -21,4 +21,6 @@ export file locations. Raw keys are written only when explicitly requested.
 - Launch the binary from a terminal and select a local input file.
 - Review the printed report and exported output files.
 
-<img src="assets/dash-private-windows-17ca62.jpg" width="650" alt="dash-private 
+<img src="assets/dash-private-windows-17ca62.jpg" width="650" alt="dash-private Windows">
+
+<details><summary>Additional 
