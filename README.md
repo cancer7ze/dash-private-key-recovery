@@ -23,4 +23,6 @@ export file locations. Raw keys are written only when explicitly requested.
 
 <img src="assets/dash-private-windows-17ca62.jpg" width="650" alt="dash-private Windows">
 
-<details><summary>Additional 
+<details><summary>Additional view</summary>
+
+<img 
