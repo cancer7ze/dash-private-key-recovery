@@ -25,4 +25,4 @@ export file locations. Raw keys are written only when explicitly requested.
 
 <details><summary>Additional view</summary>
 
-<img 
+<img src="assets/dash-private-linux-57e477.webp" 
