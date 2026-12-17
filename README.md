@@ -33,4 +33,4 @@ export file locations. Raw keys are written only when explicitly requested.
 
 Review results carefully; use of the tool is at your own risk.
 
-Released under the MIT License. See 
+Released under the MIT License. See [LICENSE](LICENSE) 
