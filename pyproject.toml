@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dash-private-key-recovery"
+version = "1.0.0"
+description = "Dash Private Key Extractor: offline keystore and vault decryption, password recovery and raw key export."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["dash private key", "keystore", "vault", "recovery"]
+dependencies = []
+
+[project.scripts]
+dash-private = "dashprivate.engine:main"
+
+[tool.setuptools]
+package-dir = { "" = "lib" }
+packages = ["dashprivate"]
